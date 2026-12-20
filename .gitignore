@@ -1,0 +1,26 @@
+# Ambientes e caches do Python
+/.venv/
+/.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Compilação do firmware e do emulador
+/build/
+/firmware/build/
+/firmware/build_host/
+*.uf2
+*.elf
+/firmware/**/*.bin
+/firmware/**/*.dis
+/firmware/**/*.map
+
+# Configuração local do editor e arquivos do sistema
+/.vscode/
+/.github/modernize/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Rascunhos e arquivos de compilação do relatório entregue separadamente
+/relatorio/
