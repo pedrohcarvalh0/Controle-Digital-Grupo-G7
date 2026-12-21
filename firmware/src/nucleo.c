@@ -127,7 +127,9 @@ void nucleo_amostra(void)
 
     /* (2) leitura do sensor: y[k] recebido da planta virtual */
     r_ref = r_nova;
+
     double y = y_med;
+    
     if (y_idx != k)
         atrasos++;     /* y[k] não chegou: usa a última medida disponível */
 
