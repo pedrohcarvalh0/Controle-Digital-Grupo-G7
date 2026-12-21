@@ -4,6 +4,10 @@ Trabalho final de Sistemas de Controle II da UNIVASF. **Pedro Henrique, Gustavo 
 
 Na Modalidade B, o Raspberry Pi Pico (RP2040) executa o controlador a cada **20 ms**. O computador integra a planta contínua em Python por Runge–Kutta de quarta ordem (RK4) e monitora o ensaio. Os dois trocam a atuação $u[k]$ e a saída $y[k]$ por USB serial, fechando a malha HIL (*hardware-in-the-loop*).
 
+## Vídeo
+
+[Assista ao vídeo do projeto no Google Drive](https://drive.google.com/file/d/1Czn4aKb9IwAIiB9ePbGFOMCuaKTmiD45/view?usp=sharing).
+
 ## Projeto e resposta simulada
 
 A planta do G7 é $G_p(s)=1/[(s+1)(s+10)]$. O projeto usa discretização por retentor de ordem zero (ZOH) e aloca o par de polos desejado com amortecimento $\zeta=0{,}7$.
