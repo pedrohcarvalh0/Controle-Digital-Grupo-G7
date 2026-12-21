@@ -4,9 +4,11 @@ Trabalho final de Sistemas de Controle II da UNIVASF. **Pedro Henrique, Gustavo 
 
 Na Modalidade B, o Raspberry Pi Pico (RP2040) executa o controlador a cada **20 ms**. O computador integra a planta contínua em Python por Runge–Kutta de quarta ordem (RK4) e monitora o ensaio. Os dois trocam a atuação $u[k]$ e a saída $y[k]$ por USB serial, fechando a malha HIL (*hardware-in-the-loop*).
 
-## Vídeo
+## Vídeo de Demonstração
 
 [Assista ao vídeo do projeto no Google Drive](https://drive.google.com/file/d/1Czn4aKb9IwAIiB9ePbGFOMCuaKTmiD45/view?usp=sharing).
+
+**Observação:** O vídeo ficou um pouco pesado e não foi possível anexá-lo diretamente ao repositório. Por isso, ele está disponível no Google Drive pelo link acima.
 
 ## Projeto e resposta simulada
 
