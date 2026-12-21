@@ -21,6 +21,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 Desktop.ini
-
-# Rascunhos e arquivos de compilação do relatório entregue separadamente
-/relatorio/
