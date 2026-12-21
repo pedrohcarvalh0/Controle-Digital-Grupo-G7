@@ -1,0 +1,22 @@
+{
+  "arquivo": "hil_completo.csv",
+  "metricas_hil": {
+    "sobressinal_pct": 5.280835017546814,
+    "t_pico": 0.7000000000000001,
+    "t_subida": 0.3420311931048051,
+    "t_acom": 1.0,
+    "y_final": 0.9999999998333333,
+    "erro_regime": 1.666666804567285e-10
+  },
+  "metricas_ideal": {
+    "sobressinal_pct": 4.596896661931327,
+    "t_pico": 0.72,
+    "t_subida": 0.35072074085820065,
+    "t_acom": 1.0,
+    "y_final": 0.9999999997469934,
+    "erro_regime": 2.5300661565808014e-10
+  },
+  "max_erro_y": 0.09575505432437492,
+  "max_erro_u": 3.7444491995454605,
+  "saturou": false
+}
